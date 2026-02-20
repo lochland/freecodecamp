@@ -22,5 +22,3 @@ def create_character(name, strength, intelligence, charisma):
     else:
         final_text = name + "\nSTR " + full_dot * strength + empty_dot * (10-strength) + "\nINT " + full_dot * intelligence + empty_dot * (10-intelligence) + "\nCHA " + full_dot * charisma + empty_dot * (10-charisma)
         return final_text
-
-print(create_character(input("Input name: "), int(input("Input strength: ")), int(input("Input intelligence: ")), int(input("Input charisma: "))))
