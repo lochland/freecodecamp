@@ -1,0 +1,42 @@
+** start of index.html **
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="description" content="A cool travel agency page for Montréal">
+    <title>Travel Agency Page</title>
+  </head>
+  <body>
+    <h1>Discover Montréal</h1>
+    <p>Travel opportunities</p>
+    <h2>Packages</h2>
+    <p>We offer a wide range of travel experiences for any budget.</p>
+    <ul>
+      <li><a href="https://www.freecodecamp.org/learn" target="_blank">Group Travels</a></li>
+      <li><a href="https://www.freecodecamp.org/learn" target="_blank">Private Tours</a></li>
+    </ul>
+    <h2>Top Itineraries</h2>
+    <figure>
+      <a href="https://www.freecodecamp.org/learn" target="_blank">
+      <img src="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fsuburbantours.com%2Fwp-content%2Fuploads%2Fmontreal2.jpg&f=1&nofb=1&ipt=818e7fb7da6cb06281300f1983ce4946412f9493ac8e114e304d3c948d17cb3e" alt="L'Oratoire Saint-Joseph du Mont Royal" style="height: 100px">
+      </a>
+      <figcaption>L'Oratoire Saint-Joseph de Mont Royal!</figcaption>
+    </figure>
+    <figure>
+      <a href="https://www.freecodecamp.org/learn" target="_blank">
+      <img src="https://montrealalive.weebly.com/uploads/6/0/4/3/60431447/1040922.jpg?698" alt="Montréal vu de l'île de Longueuil" style="height: 100px">
+      </a>
+      <figcaption>L'île de Longueuil</figcaption>
+    </figure>   
+    <figure>
+      <a href="https://www.freecodecamp.org/learn" target="_blank">
+      <img src="https://montrealalive.weebly.com/uploads/6/0/4/3/60431447/150273.jpg?960" style="height: 100px" alt="La citadelle de Québec">
+      </a>
+      <figcaption>La citadelle de Québec</figcaption>
+    </figure>
+  </body>
+</html>
+
+** end of index.html **
+

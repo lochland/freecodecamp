@@ -1,0 +1,69 @@
+** start of main.py **
+
+import math
+
+class Rectangle:
+    def __init__(self, width, height):
+        self.width = width
+        self.height = height
+    def set_width(self, width):
+        self.width = width
+    def set_height(self, height):
+        self.height = height
+    def get_area(self) -> float:
+        return self.width * self.height
+    def get_perimeter(self) -> float:
+        return 2 * (self.width + self.height)
+    def get_diagonal(self) -> float:
+        return math.sqrt((self.width ** 2) + (self.height ** 2)) 
+    def get_picture(self) -> str:
+        picture = ""
+        if self.width > 50 or self.height > 50:
+            return "Too big for picture."
+        for side in range(self.height):
+            for column in range(self.width):
+                picture += "*"
+            picture += "\n"
+        return picture
+    def get_amount_inside(self, shape):
+        times_horizontal = 0
+        times_vertical = 0
+        for i in range(2):
+            while True:
+                if self.height >= shape.height:
+                    times_vertical += 1
+                    self.height -= shape.height
+                else:
+                    break
+            while True:
+                if self.width - shape.width >= 0:
+                    times_horizontal += 1
+                    self.width -= shape.width
+                else:
+                    break
+        return times_horizontal * times_vertical
+                
+    def __str__(self):
+        return f'Rectangle(width={self.width}, height={self.height})'
+
+class Square(Rectangle):
+    def __init__(self, side_length):
+        self.width = side_length
+        self.height = side_length
+
+    def set_width(self, value):
+        self.width = value
+        self.set_height(value)
+    def set_height(self, value):
+        self.height = value
+        self.width = value
+    def set_side(self, side_length):
+        self.set_width(side_length)
+        self.set_height(side_length)
+    def __str__(self):
+        return f'Square(side={self.width})'
+    
+print(Rectangle(15, 10).get_amount_inside(Square(5)))
+
+** end of main.py **
+
